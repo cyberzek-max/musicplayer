@@ -1,0 +1,10 @@
+Playlist Name,My Playlist
+Track Count,2
+Creator,You
+Creation Date,2025-11-26
+Description,Created by CLI
+Tag,mixed
+
+ID,Title,Artist,Album,Duration,Genre,Format
+5,Smells Like Teen Spirit,Nirvana,Nevermind,5.010000,Grunge,mp3
+7,Sweet Child O' Mine,Guns N' Roses,Appetite for Destruction,5.560000,Rock,flac
